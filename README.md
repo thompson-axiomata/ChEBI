@@ -1,3 +1,21 @@
+## ChEBI · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/chebi/) · [Publisher resource](https://www.ebi.ac.uk/chebi/)
+
+Chemical Entities of Biological Interest identifies chemical entities and roles. Use the publisher for releases. The GitHub project provides an overview and license.
+
+```mermaid
+flowchart LR
+    A["Chemical entity"] -->|"has role"| B["Solvent role"]
+    B -->|"realized in"| C["Dissolution"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [ebi-chebi/ChEBI](https://github.com/ebi-chebi/ChEBI) at [`7b28409008`](https://github.com/ebi-chebi/ChEBI/commit/7b28409008fdc8bdb22c1368a650b96b4372c55d). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # Chemical Entities of Biological Interest (ChEBI)
 
 Chemical Entities of Biological Interest ([ChEBI](http://www.ebi.ac.uk/chebi)) is a freely available dictionary of molecular entities focused on ‘small’ chemical compounds. The term ‘molecular entity’ refers to any constitutionally or isotopically distinct atom, molecule, ion, ion pair, radical, radical ion, complex, conformer, etc., identifiable as a separately distinguishable entity. The molecular entities in question are either products of nature or synthetic products used to intervene in the processes of living organisms. ChEBI incorporates an ontological classification, whereby the relationships between molecular entities or classes of entities and their parents and/or children are specified.
