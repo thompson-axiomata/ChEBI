@@ -1,6 +1,8 @@
 ## ChEBI · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/chebi/) · [Publisher resource](https://www.ebi.ac.uk/chebi/)
+[Explore ChEBI in WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/chebi/) · [Publisher resource](https://www.ebi.ac.uk/chebi/)
+
+2026-12-17 · EMBL-EBI. Complete OWL class index, including deprecated identifiers. Displays named parents and existential links. [Publisher source](https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi.owl.gz)
 
 Chemical Entities of Biological Interest identifies chemical entities and roles. Use the publisher for releases. The GitHub project provides an overview and license.
 
