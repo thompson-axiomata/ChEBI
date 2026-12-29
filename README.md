@@ -1,8 +1,12 @@
-## ChEBI · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> ChEBI · Independent study guide
 
 [Explore ChEBI in WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#chebi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/chebi/) · [Publisher resource](https://www.ebi.ac.uk/chebi/)
 
 2026-12-17 · EMBL-EBI. Complete OWL class index, including deprecated identifiers. Displays named parents and existential links. [Publisher source](https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi.owl.gz)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="ChEBI architecture: domain"></a>
+
+**[About this map](axiomata/README.md)**
 
 <p align="center"><a href="https://thompson-axiomata.github.io/ChEBI/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ChEBI/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of ChEBI, 32 of its best-connected classes"></a></p>
 
