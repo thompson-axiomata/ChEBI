@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [ebi-chebi/ChEBI](https://github.com/ebi-chebi/ChEBI) at [`7b28409008`](https://github.com/ebi-chebi/ChEBI/commit/7b28409008fdc8bdb22c1368a650b96b4372c55d). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [ebi-chebi/ChEBI](https://github.com/ebi-chebi/ChEBI) at [`7b28409008`](https://github.com/ebi-chebi/ChEBI/commit/7b28409008fdc8bdb22c1368a650b96b4372c55d). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
