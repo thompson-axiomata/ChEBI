@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 775" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">ChEBI architecture</title>
+<desc id="d">Domain: main group molecular entity, polyatomic entity, ion, group, chemical substance, role, inorganic molecular entity, transition element molecular entity</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">ChEBI</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Chemical entities of biological interest and their roles</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">238,388 classes · 9 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="485.0" rx="16" fill="#e2f3f1"/><rect x="24" y="176.0" width="6" height="485.0" rx="3" fill="#008881"/>
+<text x="46.0" y="210.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M1100.0 308.0L1100.0 464.8Q1100.0 473.8 1091.0 473.8L416.0 473.8Q407.0 473.8 407.0 464.8L407.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M755.0 308.0L755.0 464.8Q755.0 473.8 746.0 473.8L416.0 473.8Q407.0 473.8 407.0 464.8L407.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 529.0L451.0 344.6Q451.0 335.6 442.0 335.6L416.0 335.6Q407.0 335.6 407.0 326.6L407.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 529.0L1549.0 372.2Q1549.0 363.2 1540.0 363.2L1229.0 363.2Q1220.0 363.2 1220.0 354.2L1220.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1130.0 308.0L1130.0 381.9Q1130.0 390.9 1121.0 390.9L844.0 390.9Q835.0 390.9 835.0 399.9L835.0 529.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1130.0 308.0L1130.0 381.9Q1130.0 390.9 1121.0 390.9L844.0 390.9Q835.0 390.9 835.0 399.9L835.0 529.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 308.0L443.0 354.2Q443.0 363.2 452.0 363.2L754.0 363.2Q763.0 363.2 763.0 372.2L763.0 529.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 308.0L443.0 354.2Q443.0 363.2 452.0 363.2L754.0 363.2Q763.0 363.2 763.0 372.2L763.0 529.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1160.0 308.0L1160.0 409.5Q1160.0 418.5 1151.0 418.5L836.0 418.5Q827.0 418.5 827.0 409.5L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1160.0 308.0L1160.0 409.5Q1160.0 418.5 1151.0 418.5L836.0 418.5Q827.0 418.5 827.0 409.5L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 308.0L799.0 326.6Q799.0 335.6 799.0 344.6L799.0 529.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 308.0L799.0 326.6Q799.0 335.6 799.0 344.6L799.0 529.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 529.0L1165.0 372.2Q1165.0 363.2 1156.0 363.2L880.0 363.2Q871.0 363.2 871.0 372.2L871.0 529.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 529.0L1165.0 372.2Q1165.0 363.2 1156.0 363.2L880.0 363.2Q871.0 363.2 871.0 372.2L871.0 529.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1201.0 529.0L1201.0 341.1Q1201.0 335.6 1195.5 335.6L1195.5 335.6Q1190.0 335.6 1190.0 330.1L1190.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1201.0 529.0L1201.0 341.1Q1201.0 335.6 1195.5 335.6L1195.5 335.6Q1190.0 335.6 1190.0 330.1L1190.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1577.0 308.0L1577.0 326.6Q1577.0 335.6 1568.0 335.6L1259.0 335.6Q1250.0 335.6 1250.0 326.6L1250.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1577.0 308.0L1577.0 326.6Q1577.0 335.6 1568.0 335.6L1259.0 335.6Q1250.0 335.6 1250.0 326.6L1250.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1505.0 308.0L1505.0 492.4Q1505.0 501.4 1496.0 501.4L488.0 501.4Q479.0 501.4 479.0 492.4L479.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1505.0 308.0L1505.0 492.4Q1505.0 501.4 1496.0 501.4L488.0 501.4Q479.0 501.4 479.0 492.4L479.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1541.0 308.0L1541.0 437.1Q1541.0 446.1 1532.0 446.1L872.0 446.1Q863.0 446.1 863.0 437.1L863.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1541.0 308.0L1541.0 437.1Q1541.0 446.1 1532.0 446.1L872.0 446.1Q863.0 446.1 863.0 437.1L863.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="946.9" y="379.9" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="982.5" y="395.4" font-size="13" fill="#8a4315" text-anchor="middle">has role</text>
+<rect x="567.4" y="352.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="603.0" y="367.8" font-size="13" fill="#8a4315" text-anchor="middle">has role</text>
+<rect x="916.5" y="407.5" width="154.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="993.5" y="423.0" font-size="13" fill="#8a4315" text-anchor="middle">is conjugate acid of</text>
+<rect x="763.4" y="324.6" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="799.0" y="340.1" font-size="13" fill="#8a4315" text-anchor="middle">has role</text>
+<rect x="982.4" y="352.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1018.0" y="367.8" font-size="13" fill="#8a4315" text-anchor="middle">has role</text>
+<rect x="1159.9" y="324.6" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1195.5" y="340.1" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="1319.2" y="324.6" width="188.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1413.5" y="340.1" font-size="13" fill="#8a4315" text-anchor="middle">is substituent group from</text>
+<rect x="897.8" y="490.4" width="188.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="505.9" font-size="13" fill="#8a4315" text-anchor="middle">is substituent group from</text>
+<rect x="1107.8" y="435.1" width="188.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1202.0" y="450.6" font-size="13" fill="#8a4315" text-anchor="middle">is substituent group from</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="219.0" font-size="13" fill="#fff" font-weight="700">Main group molecular e…</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">60,959</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >p-block molecular entity</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >s-block molecular entity</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >noble gas molecular entity</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Polyatomic entity</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">132,941</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >molecule</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >heteroatomic molecular entity</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >macromolecule</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Ion</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14,673</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >organic ion</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >anion</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >polyatomic ion</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Group</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3,423</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >organic group</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >anionic group</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >cationic group</text>
+<rect x="1057.0" y="529.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 539.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="552.0" font-size="15" fill="#fff" font-weight="700">Chemical substance</text>
+<text x="1281.0" y="552.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,776</text>
+<text x="1069.0" y="583.0" font-size="13.5" fill="#19242d" >mixture</text>
+<text x="1069.0" y="604.0" font-size="13.5" fill="#19242d" >mineral</text>
+<text x="1069.0" y="625.0" font-size="13.5" fill="#19242d" >wax</text>
+<rect x="691.0" y="529.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 539.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="552.0" font-size="15" fill="#fff" font-weight="700">Role</text>
+<text x="915.0" y="552.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,649</text>
+<text x="703.0" y="583.0" font-size="13.5" fill="#19242d" >biological role</text>
+<text x="703.0" y="604.0" font-size="13.5" fill="#19242d" >application</text>
+<text x="703.0" y="625.0" font-size="13.5" fill="#19242d" >chemical role</text>
+<rect x="325.0" y="529.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 539.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="552.0" font-size="13" fill="#fff" font-weight="700">Inorganic molecular entity</text>
+<text x="549.0" y="552.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">959</text>
+<text x="337.0" y="583.0" font-size="13.5" fill="#19242d" >inorganic hydride</text>
+<text x="337.0" y="604.0" font-size="13.5" fill="#19242d" >inorganic ion</text>
+<text x="337.0" y="625.0" font-size="13.5" fill="#19242d" >inorganic salt</text>
+<rect x="1423.0" y="529.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 539.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="552.0" font-size="13" fill="#fff" font-weight="700">Transition element mole…</text>
+<text x="1647.0" y="552.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,137</text>
+<text x="1435.0" y="583.0" font-size="13.5" fill="#19242d" >d-block molecular entity</text>
+<text x="1435.0" y="604.0" font-size="13.5" fill="#19242d" >transition element coordination…</text>
+<text x="1435.0" y="625.0" font-size="13.5" fill="#19242d" >f-block molecular entity</text>
+<text x="46.0" y="699.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 695.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="699.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 695.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="699.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="699.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 719.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="747.0" font-size="13" fill="#4c5d69" >Source: ChEBI 2026-12-17, EMBL-EBI</text>
+<text x="1712.0" y="747.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
